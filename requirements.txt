@@ -1,0 +1,9 @@
+# Install the PyTorch build suited to your operating system and hardware from
+# https://pytorch.org/get-started/locally/ before installing this file.
+torch
+torchvision
+streamlit
+Pillow
+pytest
+scikit-learn
+matplotlib

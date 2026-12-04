@@ -1,0 +1,57 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "training_loss": 0.5935078770930872,
+      "validation_loss": 0.389076592217029,
+      "validation_accuracy": 0.9014084507042254,
+      "best_checkpoint_updated": true,
+      "duration_seconds": 50.59753849999106
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.34256501563775127,
+      "validation_loss": 0.32641888918051537,
+      "validation_accuracy": 0.8802816901408451,
+      "best_checkpoint_updated": false,
+      "duration_seconds": 51.07085679999727
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.2878511753362889,
+      "validation_loss": 0.2513875298996566,
+      "validation_accuracy": 0.9245472837022133,
+      "best_checkpoint_updated": true,
+      "duration_seconds": 31.284821099994588
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.25496300525752913,
+      "validation_loss": 0.23468404732479656,
+      "validation_accuracy": 0.9356136820925554,
+      "best_checkpoint_updated": true,
+      "duration_seconds": 33.444138699996984
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.24647086547170896,
+      "validation_loss": 0.22186667945843108,
+      "validation_accuracy": 0.9366197183098591,
+      "best_checkpoint_updated": true,
+      "duration_seconds": 39.867568999994546
+    }
+  ],
+  "class_to_idx": {
+    "Tomato___Bacterial_spot": 0,
+    "Tomato___Early_blight": 1,
+    "Tomato___Late_blight": 2,
+    "Tomato___healthy": 3
+  },
+  "model_config": {
+    "architecture": "mobilenet_v2",
+    "num_classes": 4,
+    "image_size": 224,
+    "pretrained_weights": "MobileNet_V2_Weights.DEFAULT",
+    "frozen_feature_extractor": true
+  }
+}

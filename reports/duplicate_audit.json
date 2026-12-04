@@ -1,0 +1,1804 @@
+{
+  "dataset_root": "data\\tomato",
+  "split_manifest": "data\\splits.json",
+  "image_count": 6627,
+  "threshold": {
+    "algorithm": "64-bit horizontal dHash",
+    "maximum_hamming_distance": 5
+  },
+  "summary": {
+    "exact_duplicate_groups": 14,
+    "exact_cross_split_groups": 10,
+    "near_duplicate_pairs": 34,
+    "near_duplicate_groups": 31,
+    "near_cross_split_pairs": 17,
+    "near_cross_split_groups": 16,
+    "near_cross_split_pair_counts": {
+      "test vs train": 6,
+      "test vs validation": 3,
+      "train vs validation": 8
+    },
+    "per_class": {
+      "Tomato___Bacterial_spot": {
+        "exact_duplicate_groups": 0,
+        "near_duplicate_groups": 11,
+        "near_cross_split_pairs": 6
+      },
+      "Tomato___Early_blight": {
+        "exact_duplicate_groups": 0,
+        "near_duplicate_groups": 0,
+        "near_cross_split_pairs": 0
+      },
+      "Tomato___Late_blight": {
+        "exact_duplicate_groups": 8,
+        "near_duplicate_groups": 11,
+        "near_cross_split_pairs": 7
+      },
+      "Tomato___healthy": {
+        "exact_duplicate_groups": 6,
+        "near_duplicate_groups": 10,
+        "near_cross_split_pairs": 4
+      }
+    }
+  },
+  "exact_duplicate_groups": [
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/2c47b891-3c97-48f1-a2cc-5aa53d3a1148___GHLB2 Leaf 9011.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "7ff8410db407008bb9aecf0cc5505f2b47ffd89e508413a30ea983b4bc169714"
+        },
+        {
+          "path": "Tomato___Late_blight/1a69b38b-c4eb-42c4-9584-bcb14fb8db0c___GHLB2 Leaf 9011.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "7ff8410db407008bb9aecf0cc5505f2b47ffd89e508413a30ea983b4bc169714"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/3fae9c64-18f0-4a67-9f97-554248bb1bed___GHLB_PS Leaf 24 Day 16.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "4913a3835e692530e507d542caccacc0d0a7b2fd708782cdec6236a1a0dbbcd6"
+        },
+        {
+          "path": "Tomato___Late_blight/5de6da85-f8c4-48c4-b463-3e6bd78884cc___GHLB_PS Leaf 24 Day 16.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "4913a3835e692530e507d542caccacc0d0a7b2fd708782cdec6236a1a0dbbcd6"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/48c55974-9fe9-4f4b-94f7-c8cd127d1e05___GHLB_PS Leaf 23.7 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "375eee7b5da77c7afdd73d089574bee3148d04cbe266ee070ee4774d26aca750"
+        },
+        {
+          "path": "Tomato___Late_blight/bd4f09bd-ee85-4ab1-bce0-8cde3fdd7f1b___GHLB_PS Leaf 23.7 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "375eee7b5da77c7afdd73d089574bee3148d04cbe266ee070ee4774d26aca750"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/5f21282c-e2ef-4c4a-ace1-b5701fe7effc___GHLB2 Leaf 8999.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "2aeb7479e975df37dfb54aa7b403f57f2ad90b018c37809e572a2a932f55d2a7"
+        },
+        {
+          "path": "Tomato___Late_blight/e5d707cd-077c-43af-bda9-6138e516ff51___GHLB2 Leaf 8999.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "2aeb7479e975df37dfb54aa7b403f57f2ad90b018c37809e572a2a932f55d2a7"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/c1775bad-7c02-41fb-bb7d-f8df91d60ac3___GHLB_PS Leaf 23.5 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "90220c67ab2c3ed150e93f0c26691d463200e784c74152e62acedac8a4d2d525"
+        },
+        {
+          "path": "Tomato___Late_blight/98586693-fe1f-4ea0-8e27-4501b61cf09b___GHLB_PS Leaf 23.5 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "90220c67ab2c3ed150e93f0c26691d463200e784c74152e62acedac8a4d2d525"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/d6e6897a-5083-4914-9903-804c5684a956___GHLB2 Leaf 102.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "a05e573ae6c4a28b077b8c9d01249be849f4f8e1790b2625b42c6bc01098f718"
+        },
+        {
+          "path": "Tomato___Late_blight/d81682aa-746b-4e07-af2b-52ebb6f4c017___GHLB2 Leaf 102.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "a05e573ae6c4a28b077b8c9d01249be849f4f8e1790b2625b42c6bc01098f718"
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/d82b634e-9a19-497b-b698-aaf100d622a1___GHLB_PS Leaf 24 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "3a60a7b6f3a287981d21dca37f27e5480cc46d1144688d435e53db7a47b7006f"
+        },
+        {
+          "path": "Tomato___Late_blight/861d8b00-57a4-46b0-b51a-09d102dbe119___GHLB_PS Leaf 24 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "3a60a7b6f3a287981d21dca37f27e5480cc46d1144688d435e53db7a47b7006f"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/e20107e7-137f-400e-817f-5dc4c58e5d70___GHLB2 Leaf 8677.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "6e1610d4e0f6f84108af112322d11779254b2b2d41958449c64b0bf938628444"
+        },
+        {
+          "path": "Tomato___Late_blight/5688ea99-c949-41d0-bbab-9cbf0ffb8bcd___GHLB2 Leaf 8677.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "6e1610d4e0f6f84108af112322d11779254b2b2d41958449c64b0bf938628444"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/068e324c-faf6-40d6-8f83-578907f1cac5___GH_HL Leaf 466.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "2a05a74db3a270ac0ec77c00ebe89a332eed589819435129cc3c29eb6e701eb2"
+        },
+        {
+          "path": "Tomato___healthy/34c81c57-e1fa-49dd-a49d-34fe8b2385fe___GH_HL Leaf 466.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "test",
+          "sha256": "2a05a74db3a270ac0ec77c00ebe89a332eed589819435129cc3c29eb6e701eb2"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/37aad83b-7ff8-4b35-b3ed-fb8e0f54910b___GH_HL Leaf 342.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "68cda8c3ceca7626cc6727e14186d356b10d1e345eb16e425ef82f21a30258ed"
+        },
+        {
+          "path": "Tomato___healthy/e786ac89-29fe-47e3-b49e-b9a9ee7edd9d___GH_HL Leaf 342.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "68cda8c3ceca7626cc6727e14186d356b10d1e345eb16e425ef82f21a30258ed"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/488feb1c-4b9f-44e7-8aa6-4103a9601f5f___GH_HL Leaf 434.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "12852b3616bcf0ba39b03b5677e74f50f5f6abf4d38957fe17949e23e2a4b244"
+        },
+        {
+          "path": "Tomato___healthy/a5de43e7-fc2f-4a14-a8e6-c0f2f94c84f1___GH_HL Leaf 434.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "12852b3616bcf0ba39b03b5677e74f50f5f6abf4d38957fe17949e23e2a4b244"
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/505465db-407b-4e0a-8110-7479dad5261c___GH_HL Leaf 389.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "addddf5cb2a74192c9836be70fc223659062675eb325d55429c341a0c44937d0"
+        },
+        {
+          "path": "Tomato___healthy/37203047-d8ba-43f7-b31e-d496c41c569c___GH_HL Leaf 389.JPG",
+          "class": "Tomato___healthy",
+          "split": "test",
+          "sha256": "addddf5cb2a74192c9836be70fc223659062675eb325d55429c341a0c44937d0"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/9662364c-aaba-45e3-b907-10792d60578c___GH_HL Leaf 220.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "32e9ffabaa054c19ae8df95e94fbd7a25105defdea1214eb5f8bd804ea9a7428"
+        },
+        {
+          "path": "Tomato___healthy/d2ce7896-6fa4-45e6-96c5-d162da0e3e1c___GH_HL Leaf 220.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "32e9ffabaa054c19ae8df95e94fbd7a25105defdea1214eb5f8bd804ea9a7428"
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/1af0bfe1-4bcf-4b8b-be66-5d0953eb647e___GH_HL Leaf 482.2.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "61f6fa6195ef5c59c4918a292c641d4cd3d2d31ff051dcd0f36a625daf93f5ef"
+        },
+        {
+          "path": "Tomato___healthy/cfd491d6-4af5-4728-8f0e-0d330a07174a___GH_HL Leaf 482.2.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "61f6fa6195ef5c59c4918a292c641d4cd3d2d31ff051dcd0f36a625daf93f5ef"
+        }
+      ],
+      "splits": [
+        "validation"
+      ]
+    }
+  ],
+  "exact_cross_split_groups": [
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/2c47b891-3c97-48f1-a2cc-5aa53d3a1148___GHLB2 Leaf 9011.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "7ff8410db407008bb9aecf0cc5505f2b47ffd89e508413a30ea983b4bc169714"
+        },
+        {
+          "path": "Tomato___Late_blight/1a69b38b-c4eb-42c4-9584-bcb14fb8db0c___GHLB2 Leaf 9011.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "7ff8410db407008bb9aecf0cc5505f2b47ffd89e508413a30ea983b4bc169714"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/3fae9c64-18f0-4a67-9f97-554248bb1bed___GHLB_PS Leaf 24 Day 16.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "4913a3835e692530e507d542caccacc0d0a7b2fd708782cdec6236a1a0dbbcd6"
+        },
+        {
+          "path": "Tomato___Late_blight/5de6da85-f8c4-48c4-b463-3e6bd78884cc___GHLB_PS Leaf 24 Day 16.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "4913a3835e692530e507d542caccacc0d0a7b2fd708782cdec6236a1a0dbbcd6"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/48c55974-9fe9-4f4b-94f7-c8cd127d1e05___GHLB_PS Leaf 23.7 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "375eee7b5da77c7afdd73d089574bee3148d04cbe266ee070ee4774d26aca750"
+        },
+        {
+          "path": "Tomato___Late_blight/bd4f09bd-ee85-4ab1-bce0-8cde3fdd7f1b___GHLB_PS Leaf 23.7 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "375eee7b5da77c7afdd73d089574bee3148d04cbe266ee070ee4774d26aca750"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/5f21282c-e2ef-4c4a-ace1-b5701fe7effc___GHLB2 Leaf 8999.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "2aeb7479e975df37dfb54aa7b403f57f2ad90b018c37809e572a2a932f55d2a7"
+        },
+        {
+          "path": "Tomato___Late_blight/e5d707cd-077c-43af-bda9-6138e516ff51___GHLB2 Leaf 8999.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "2aeb7479e975df37dfb54aa7b403f57f2ad90b018c37809e572a2a932f55d2a7"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/c1775bad-7c02-41fb-bb7d-f8df91d60ac3___GHLB_PS Leaf 23.5 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "90220c67ab2c3ed150e93f0c26691d463200e784c74152e62acedac8a4d2d525"
+        },
+        {
+          "path": "Tomato___Late_blight/98586693-fe1f-4ea0-8e27-4501b61cf09b___GHLB_PS Leaf 23.5 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "90220c67ab2c3ed150e93f0c26691d463200e784c74152e62acedac8a4d2d525"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/d82b634e-9a19-497b-b698-aaf100d622a1___GHLB_PS Leaf 24 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "3a60a7b6f3a287981d21dca37f27e5480cc46d1144688d435e53db7a47b7006f"
+        },
+        {
+          "path": "Tomato___Late_blight/861d8b00-57a4-46b0-b51a-09d102dbe119___GHLB_PS Leaf 24 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "3a60a7b6f3a287981d21dca37f27e5480cc46d1144688d435e53db7a47b7006f"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/e20107e7-137f-400e-817f-5dc4c58e5d70___GHLB2 Leaf 8677.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "6e1610d4e0f6f84108af112322d11779254b2b2d41958449c64b0bf938628444"
+        },
+        {
+          "path": "Tomato___Late_blight/5688ea99-c949-41d0-bbab-9cbf0ffb8bcd___GHLB2 Leaf 8677.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "6e1610d4e0f6f84108af112322d11779254b2b2d41958449c64b0bf938628444"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/068e324c-faf6-40d6-8f83-578907f1cac5___GH_HL Leaf 466.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "2a05a74db3a270ac0ec77c00ebe89a332eed589819435129cc3c29eb6e701eb2"
+        },
+        {
+          "path": "Tomato___healthy/34c81c57-e1fa-49dd-a49d-34fe8b2385fe___GH_HL Leaf 466.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "test",
+          "sha256": "2a05a74db3a270ac0ec77c00ebe89a332eed589819435129cc3c29eb6e701eb2"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/37aad83b-7ff8-4b35-b3ed-fb8e0f54910b___GH_HL Leaf 342.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "68cda8c3ceca7626cc6727e14186d356b10d1e345eb16e425ef82f21a30258ed"
+        },
+        {
+          "path": "Tomato___healthy/e786ac89-29fe-47e3-b49e-b9a9ee7edd9d___GH_HL Leaf 342.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "68cda8c3ceca7626cc6727e14186d356b10d1e345eb16e425ef82f21a30258ed"
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/505465db-407b-4e0a-8110-7479dad5261c___GH_HL Leaf 389.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "addddf5cb2a74192c9836be70fc223659062675eb325d55429c341a0c44937d0"
+        },
+        {
+          "path": "Tomato___healthy/37203047-d8ba-43f7-b31e-d496c41c569c___GH_HL Leaf 389.JPG",
+          "class": "Tomato___healthy",
+          "split": "test",
+          "sha256": "addddf5cb2a74192c9836be70fc223659062675eb325d55429c341a0c44937d0"
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    }
+  ],
+  "near_duplicate_groups": [
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/01a3cf3f-94c1-44d5-8972-8c509d62558e___GCREC_Bact.Sp 3396.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "36f537cc7496d7bfb5221832df23d58a5adf9892c44b127afee82ccb0a357269",
+          "dhash_int": 5624458389556501913
+        },
+        {
+          "path": "Tomato___Bacterial_spot/cc10d1bc-301a-4f99-85cb-94c73acfbeea___GCREC_Bact.Sp 3397.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "b6a8d6cb6bb2aaed90402f136dbe2753beef8177d7473ca82bcc7ef1bded2c24",
+          "dhash_int": 5480378351488802185
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/1ee0cf88-307d-4c0c-af30-6031c2cbd256___GCREC_Bact.Sp 5840.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "9cf30a83930bf431f7b3f943cf8442cd14066c7ee652f6bf834949eb3764b4cd",
+          "dhash_int": 5514120302397821830
+        },
+        {
+          "path": "Tomato___Bacterial_spot/cf155207-09bc-454e-a31b-0d469c9bb3d7___GCREC_Bact.Sp 2989.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "2b90e38f590a6ead55f60945b8b71337faca62588b1b63e4f1770866a07253d7",
+          "dhash_int": 5516372102211508102
+        },
+        {
+          "path": "Tomato___Bacterial_spot/767eb77f-de18-4314-a465-4df8d442f468___GCREC_Bact.Sp 5951.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "6bf24950e0b0dd51077d4d74d69c2bfdc17187ac1aff03dae3c07d238dc7fbd6",
+          "dhash_int": 5552400899431798663
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/25a52867-003f-4390-a80d-03c63c038e9a___UF.GRC_BS_Lab Leaf 0341.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "4fd92f803351f227d0d338291427e29c957d15c63e0ee5cb1b01f3ef9755cbb1",
+          "dhash_int": 856850489477896
+        },
+        {
+          "path": "Tomato___Bacterial_spot/f1cc12b3-3116-4b31-81fc-6383303f84ae___UF.GRC_BS_Lab Leaf 0352.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "65f6c7ab6b9486b5b5553916a5c6a4f66dad96f41fa9c424663c59c37b05d35a",
+          "dhash_int": 854651449182976
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/2d135819-8bf4-4d5a-a503-c184ed800d0c___GCREC_Bact.Sp 6015.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "d7f12d9811d2ac8dcbc282be83e91889100bc5c7d4f6b3553b261909065d2a64",
+          "dhash_int": 2688120332349548295
+        },
+        {
+          "path": "Tomato___Bacterial_spot/67da0ec7-c06a-4d27-af36-17b4a1630830___GCREC_Bact.Sp 5619.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "9f6d21b0ba3945bad8042bf7153d959d7c1f35e816086490b557d680883ddac7",
+          "dhash_int": 11911633141052421383
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/3b41dc98-4539-4b3d-9400-2867156db0fc___GCREC_Bact.Sp 3483.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "d1da405f0a13ab0fc7a9375f96b1efc0c25edc8b161fe93b65b94b6f0de36554",
+          "dhash_int": 5588429627563643675
+        },
+        {
+          "path": "Tomato___Bacterial_spot/b5f208b2-bfa5-4542-bbd3-265519820575___GCREC_Bact.Sp 6127.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "2a6d8faf213e17b5a8f12752e2d69acbc49f2b777e4fd92e6c978f4f362339c5",
+          "dhash_int": 5552400830276115231
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/5cc48c5c-f74c-4e20-820f-e03f8bff3e3e___GCREC_Bact.Sp 6008.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "357e65b55ab98fdec01ae497ff2e8c836705538ee858290e3eeea00d8c0c6c64",
+          "dhash_int": 14812082005121114061
+        },
+        {
+          "path": "Tomato___Bacterial_spot/aeda6048-63dc-44ea-b479-b139131c3846___GCREC_Bact.Sp 5604.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "a3d4afa76dc82fad11c67556040ed8dcb12b005a001412c630be44ff7225a467",
+          "dhash_int": 14811835715456016077
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/6d746b6c-52f8-4831-b541-c74d0984c130___GCREC_Bact.Sp 3169.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "b7c3a8dc268a2027852fcf05f586e057436ef64e473362f1c758420c1162446c",
+          "dhash_int": 5515808000975250319
+        },
+        {
+          "path": "Tomato___Bacterial_spot/02fd4e60-db82-441c-87f6-08de768a4462___GCREC_Bact.Sp 5547.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "fc454542c58ac96b950265544f0d227f55d5f04552016e0db7d577f46f5dd867",
+          "dhash_int": 7821651078904230671
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/b658ae6e-bdd0-4e49-8709-aa6afcb95c22___GCREC_Bact.Sp 5864.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "train",
+          "sha256": "f8d04d91e063413332c8c2051ed27a0b8a9722b82e855b8985467cd51b14cbb7",
+          "dhash_int": 5516354441876673287
+        },
+        {
+          "path": "Tomato___Bacterial_spot/d78cf219-53eb-4269-830d-e1822caa8fdd___GCREC_Bact.Sp 5755.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "16e5c4d814d7514b102f065eab7c08827057d6b2f16e2fb3ce9a45f972c4d700",
+          "dhash_int": 5516353341827912463
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/08f6ed0a-4cd0-4bd3-8983-469002cad2d9___GHLB2 Leaf 9078.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "7ae2b668c901ca28f6d0ec2783785fd562921608f80a0b9d031d9d17f9965d63",
+          "dhash_int": 18430580270233800679
+        },
+        {
+          "path": "Tomato___Late_blight/1e65a5c4-ba60-4edb-817c-c281d5a5e364___GHLB2 Leaf 9079.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "e6f7b2aab4ef66601543065a327654bfbcfe9a2e357f12ff81110d1e7b50dafd",
+          "dhash_int": 18075077374648225767
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/17fcb016-4663-4f95-bc0b-b40392235015___GHLB_PS Leaf 35.1 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "51d73b34f37692189f74c2b57d931f2d76ca9f5c868beb3514c8674744f7e1ab",
+          "dhash_int": 1157480847317840928
+        },
+        {
+          "path": "Tomato___Late_blight/7b343a4c-5fbc-40f6-83da-ccae49ebd5fb___GHLB_PS Leaf 35 Day 13.jpg",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "cb703c50d539088eeb98e088cf938d74418c7d5e5f3dec926f6f868f8a26a74c",
+          "dhash_int": 1175495245827322880
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/57e8eac3-bf54-463c-a3d7-6ef04ae0a8dc___GHLB2 Leaf 124.3.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "cf82a9f9c27e8b07b9908255aeee27697abce49ee6cdb53fa7bba3736c6d2a46",
+          "dhash_int": 8210330198838525177
+        },
+        {
+          "path": "Tomato___Late_blight/87815762-3104-4c15-96c5-238ecda66998___GHLB2 Leaf 124.2.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "de15801880356341ad2a0a98b88a0a577c284b22d57203aa3e0d5fec8dc82869",
+          "dhash_int": 3598643089489313273
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/804affe6-213e-4bcc-8736-e5034a31e454___GHLB2 Leaf 8659.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "5dc620b2fed798e0c1a339e3c0301219935fca99df5d4085c9e3674b55dd4427",
+          "dhash_int": 13890392155140390912
+        },
+        {
+          "path": "Tomato___Late_blight/938a5ed3-127f-4e05-8e96-9d2225d094c7___GHLB2 Leaf 8784.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "644f7e64d0f190219f5c8e8d3435f0b53dd3faa0e3e0474e00fe326897c33ecb",
+          "dhash_int": 17358234254139719680
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/8130621c-8ff8-4fd9-bd54-765491adc31f___GHLB2 Leaf 8822.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "d3fb5be9c2dc2c63e5fe2e2bce3b2cf1ab2564266c3988d87f04380c81874f13",
+          "dhash_int": 18230236798854889471
+        },
+        {
+          "path": "Tomato___Late_blight/b4aa6858-29d7-4ff7-9225-e5f003ce8566___GHLB2 Leaf 8856.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "7cd960af1a61b6177b68323d68b53647c840208c7a63dc194a7b4853e4530254",
+          "dhash_int": 18230232470080978943
+        },
+        {
+          "path": "Tomato___Late_blight/9c8ae903-054b-4c55-bce9-5a1752771123___GHLB2 Leaf 8855.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "7f76984d23db80ed7dae4e185555cb4aa1a288bd20ab87ebbba598a293a737a7",
+          "dhash_int": 17937498218870865919
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/a5af0d83-aba8-4353-bfa4-ea4f959d9787___GHLB2 Leaf 9052.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "ee6400592adb9ecb2cd4dee15ff3a46c129564b4b3f50e85e5894bab9d38ef5d",
+          "dhash_int": 434041026518385808
+        },
+        {
+          "path": "Tomato___Late_blight/9b0836db-9e56-4dc2-ba79-2d02907eaee1___GHLB2 Leaf 9048.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "6d96208ee7a2cb32888a9d8b0f5ab7c2d30366d358f3707f9d95d1a650270aa5",
+          "dhash_int": 1696561794057360
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/a86b02a2-3f97-4ce9-a9ff-1a77c36f9e4d___GHLB2 Leaf 8903.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "b5e35619652165b2e043a72c3f280a3432fc4af986b2a2f3867ec9b49cb4244f",
+          "dhash_int": 17936894721456999424
+        },
+        {
+          "path": "Tomato___Late_blight/b694de0e-542c-4b7a-b322-30cea130719d___GHLB2 Leaf 8720.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "023e834cdce5149cd1c3622f83512d17764702bb5c165dbfd358ca9933628926",
+          "dhash_int": 17937458701665698816
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/abc618dc-e185-4866-a09c-6073404cac76___GHLB2 Leaf 153.1.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "c187aa31addeca08c0f292255fe9edadf18996da381ee88afef1353bc1af4057",
+          "dhash_int": 16567046737116503823
+        },
+        {
+          "path": "Tomato___Late_blight/de272472-c653-4102-beac-6813da817d21___GHLB2 Leaf 153.2.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "25583b23d782454dc1ee44810a1dceb70eb921bc5f23b5ab44b82ca2bd798980",
+          "dhash_int": 16278820759010742031
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/cebd5337-bb61-4454-93da-bba4169f0802___GHLB2 Leaf 145.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "d6ee9c70288ff3621460b22c6a3fc0adbb0de24daf899720cb999ac49ecf3cb2",
+          "dhash_int": 18446293769808772095
+        },
+        {
+          "path": "Tomato___Late_blight/bf0b58c2-1d95-4f37-80ea-1bcd82e9c59b___GHLB2 Leaf 145.4.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "validation",
+          "sha256": "ce55b9b50a64463dbb0098a2c208c4feccacb246379dabc8d262c086a8055ebf",
+          "dhash_int": 18230138582162732031
+        },
+        {
+          "path": "Tomato___Late_blight/16e4a1f9-21c2-4c1a-bdbc-1336da74ba2c___GHLB2 Leaf 145.3.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "ebeb7555d732b3fc9e4a7bf4c27bca50ef5a62f7f3ce5fc80b90cf4a8c416733",
+          "dhash_int": 17941890611539080191
+        }
+      ],
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/d31734a0-98c8-43a2-9b17-166785e192f8___GHLB2 Leaf 8706.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "76b7dbfe837a736b675a0026c7ee5f93ad22999936def0c39bedd83e83544ba3",
+          "dhash_int": 17502279198478762752
+        },
+        {
+          "path": "Tomato___Late_blight/1ac4f6ea-d2d0-4b94-93f0-788a5e92fe90___GHLB2 Leaf 8707.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "test",
+          "sha256": "6d47499841ff90a6ed93a03ad5f76e94b7739c4981d6a856706b015330d59895",
+          "dhash_int": 17358164009867215360
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG",
+          "class": "Tomato___Late_blight",
+          "split": "train",
+          "sha256": "da93f61c6f7e9864fd2d38827d838567081222ec4ebb36eeb17ec160b6f9767b",
+          "dhash_int": 17361501851776939007
+        },
+        {
+          "path": "Tomato___healthy/883b7c13-7aef-4ae9-bd70-065a16226e9d___GH_HL Leaf 170.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "25e3044fc977a7b325e4c0107d157ea243d398ca2ef9c87d7826b26149c81433",
+          "dhash_int": 17343487453275845607
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/167247af-fd67-4b70-a72e-052dc5ea863b___GH_HL Leaf 388.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "8eefedb8a4fb78674325f7d7275547c829400c14e5310eb6739a53bf90e6b93f",
+          "dhash_int": 14739215291186910035
+        },
+        {
+          "path": "Tomato___healthy/9bda0790-8cb2-4dce-8b8a-debdbd08a67d___GH_HL Leaf 388.JPG",
+          "class": "Tomato___healthy",
+          "split": "test",
+          "sha256": "b01f49c9b067439751aa661556e9894d6937444d0f088e936d97b1746430d965",
+          "dhash_int": 14414956118016242515
+        }
+      ],
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/247e79d6-1874-4ce4-a777-a03a4f94edbf___GH_HL Leaf 211.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "4174252547064aef2c44294ef0b27f8a3f35d950f6e3d3f5041e642ce7efb8f9",
+          "dhash_int": 1373333157892419955
+        },
+        {
+          "path": "Tomato___healthy/e545c1a3-4e0a-4951-be42-4d41a14441d7___GH_HL Leaf 211.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "38ffa9c86053be2f3744d62fb6241e065851fd86251f67e9fc222570a1c5da20",
+          "dhash_int": 1373328614353891699
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/2a089ff8-0fcf-4b18-b746-f997e3b18065___GH_HL Leaf 456.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "471047a888fd3f98a04dea7779db512bb608d87b96f0427611fa43ab2ab222eb",
+          "dhash_int": 5378550511181066518
+        },
+        {
+          "path": "Tomato___healthy/38f54137-3e02-48fb-9fc1-0d444a13c40b___GH_HL Leaf 456.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "1c000d0bee708721e09d2483bd03e58e4109c896d641419250aac8df375caa69",
+          "dhash_int": 5227609554919977238
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/48a36957-9e8e-4a17-b789-e775ea4bc523___GH_HL Leaf 254.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "ec4272f875e71a6dbc15773ac7f19364eb2997ce9e904251583877607ab9ea2a",
+          "dhash_int": 873189736748953879
+        },
+        {
+          "path": "Tomato___healthy/e2085395-2d3c-4698-ad7f-da9fdc73c4d1___GH_HL Leaf 254.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "3a5a6953f2411d0a2687cb45726d4d72502adceed421e0ce6b8ee85193e7f5d5",
+          "dhash_int": 873189775403659607
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/5153c319-4ab2-4ad0-af02-37219b0766d3___GH_HL Leaf 500.3.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "0fa0465419a2c6e1ab49240e9b41e1c923031adbf3f82feee67b9a39c71501f4",
+          "dhash_int": 17334380336979851071
+        },
+        {
+          "path": "Tomato___healthy/e6fdaad9-b536-46c3-a819-faf414cfbf47___GH_HL Leaf 500.2.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "40e479fc1f8768728004f09b6756ad920f6fae0024091c612c4b47f1ceaf19fc",
+          "dhash_int": 17336632686549349247
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/8d4a3b2d-bcef-4861-a0a0-c3cb0a1990ce___GH_HL Leaf 204.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "18f79c41dff5db13151e058482f2f2841b9538a16cd911b27163418f56859bc3",
+          "dhash_int": 10055158288870461561
+        },
+        {
+          "path": "Tomato___healthy/973c9431-f521-462d-82fa-442196087ca8___GH_HL Leaf 204.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "5f2fc50e0bd20a755e9a042299b59cbecc22ed2bc40a1aff643d969b8035229e",
+          "dhash_int": 10019122899076698225
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/9f1704fc-28ae-4e27-a6f3-885811ea80e2___GH_HL Leaf 260.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "260305763e2da3aba702026c15b82f7677abf5345af8ee61ffcd7cf88dc07703",
+          "dhash_int": 4301909002288198035
+        },
+        {
+          "path": "Tomato___healthy/a37b6334-5748-413a-9c7d-85c3ac8edee8___GH_HL Leaf 260.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "c878b600ddcd9ead17febb01f8a438aee17066e06330d19c4073c2c59a0549f5",
+          "dhash_int": 1996065993082892567
+        }
+      ],
+      "splits": [
+        "train"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/fde29807-8223-4fc5-a06b-7cc93101a6d1___GH_HL Leaf 174.JPG",
+          "class": "Tomato___healthy",
+          "split": "train",
+          "sha256": "87d65054ec9d02113e4f6837c419106375d68713572a0e08f8b5c6e9df9139a9",
+          "dhash_int": 16166532086728456063
+        },
+        {
+          "path": "Tomato___healthy/92c06519-cec4-4091-9ae1-5ea8b56c89cd___GH_HL Leaf 525.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "46e17af688466429e54e261f6d3d771d747acec056b92f334a9d820c412628f0",
+          "dhash_int": 17319454143246989119
+        }
+      ],
+      "splits": [
+        "train",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/4d02e3e4-c583-402a-adc0-b258c8a3384f___UF.GRC_BS_Lab Leaf 0287.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "2f906b0dcc7f42163d32fb3db23bfeaea6ca8668d80c4b25fa4209843277a763",
+          "dhash_int": 9371717278950176767
+        },
+        {
+          "path": "Tomato___Bacterial_spot/f8efccbd-9721-4291-a095-9fb29527bbc4___UF.GRC_BS_Lab Leaf 0235.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "test",
+          "sha256": "29dbc4dea2e4bc42ab8f7887c8ec6e6e05fecb6abf40c8c07da0aab9dacd681d",
+          "dhash_int": 9948178035552780287
+        }
+      ],
+      "splits": [
+        "test",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/98ebc6ae-4ce1-4332-a55c-f6756edb6459___GCREC_Bact.Sp 3232.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "validation",
+          "sha256": "224fbcf135f04041782c768661c88fdaa0c84d28d79201489c7d863bc74e483a",
+          "dhash_int": 1010819741955208990
+        },
+        {
+          "path": "Tomato___Bacterial_spot/707dc081-60c2-4362-a91e-6c6eacf4d081___GCREC_Bact.Sp 5613.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "test",
+          "sha256": "6daea1d55a0e8b12ada7b8a1cb5fa004154e0f992a1733631c58b58fbcc15f78",
+          "dhash_int": 1082877335991164702
+        }
+      ],
+      "splits": [
+        "test",
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___healthy/5c4d21aa-76f8-4ab7-8440-65fd3cac640b___GH_HL Leaf 263.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "a0b87d552a048a2e48bbd527498d40d7dd3ef0f8547fde17d86ca1afa6bfd48b",
+          "dhash_int": 437749883746857733
+        },
+        {
+          "path": "Tomato___healthy/7620a603-c3cd-4893-9481-901c9950bb00___GH_HL Leaf 263.1.JPG",
+          "class": "Tomato___healthy",
+          "split": "validation",
+          "sha256": "1d3af1d550f16a0a6dbb3472049ad5d2c9695180a1d269c268cc012c193f5708",
+          "dhash_int": 510651902714917669
+        }
+      ],
+      "splits": [
+        "validation"
+      ]
+    },
+    {
+      "members": [
+        {
+          "path": "Tomato___Bacterial_spot/2224e59e-d71f-4d3e-8d48-7dc90551aeb1___UF.GRC_BS_Lab Leaf 0251.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "test",
+          "sha256": "9623ed81ee9078dbd416bc52a7560674728cf420b220022ab1423afd7b995d5a",
+          "dhash_int": 18426398332166860799
+        },
+        {
+          "path": "Tomato___Bacterial_spot/acbad9e6-d801-48d5-92ee-9fae23fcfb93___UF.GRC_BS_Lab Leaf 0250.JPG",
+          "class": "Tomato___Bacterial_spot",
+          "split": "test",
+          "sha256": "951e720051f66ba69c1d8b63a83f8ecdc00ba59d8096eb16cd52621f9d4bf777",
+          "dhash_int": 18372355131269640191
+        }
+      ],
+      "splits": [
+        "test"
+      ]
+    }
+  ],
+  "near_duplicate_pairs": [
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/01a3cf3f-94c1-44d5-8972-8c509d62558e___GCREC_Bact.Sp 3396.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "36f537cc7496d7bfb5221832df23d58a5adf9892c44b127afee82ccb0a357269"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/cc10d1bc-301a-4f99-85cb-94c73acfbeea___GCREC_Bact.Sp 3397.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "b6a8d6cb6bb2aaed90402f136dbe2753beef8177d7473ca82bcc7ef1bded2c24"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/1ee0cf88-307d-4c0c-af30-6031c2cbd256___GCREC_Bact.Sp 5840.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "9cf30a83930bf431f7b3f943cf8442cd14066c7ee652f6bf834949eb3764b4cd"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/cf155207-09bc-454e-a31b-0d469c9bb3d7___GCREC_Bact.Sp 2989.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "2b90e38f590a6ead55f60945b8b71337faca62588b1b63e4f1770866a07253d7"
+      },
+      "hamming_distance": 2
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/25a52867-003f-4390-a80d-03c63c038e9a___UF.GRC_BS_Lab Leaf 0341.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "4fd92f803351f227d0d338291427e29c957d15c63e0ee5cb1b01f3ef9755cbb1"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/f1cc12b3-3116-4b31-81fc-6383303f84ae___UF.GRC_BS_Lab Leaf 0352.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "65f6c7ab6b9486b5b5553916a5c6a4f66dad96f41fa9c424663c59c37b05d35a"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/2d135819-8bf4-4d5a-a503-c184ed800d0c___GCREC_Bact.Sp 6015.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "d7f12d9811d2ac8dcbc282be83e91889100bc5c7d4f6b3553b261909065d2a64"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/67da0ec7-c06a-4d27-af36-17b4a1630830___GCREC_Bact.Sp 5619.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "9f6d21b0ba3945bad8042bf7153d959d7c1f35e816086490b557d680883ddac7"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/3b41dc98-4539-4b3d-9400-2867156db0fc___GCREC_Bact.Sp 3483.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "d1da405f0a13ab0fc7a9375f96b1efc0c25edc8b161fe93b65b94b6f0de36554"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/b5f208b2-bfa5-4542-bbd3-265519820575___GCREC_Bact.Sp 6127.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "2a6d8faf213e17b5a8f12752e2d69acbc49f2b777e4fd92e6c978f4f362339c5"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/5cc48c5c-f74c-4e20-820f-e03f8bff3e3e___GCREC_Bact.Sp 6008.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "357e65b55ab98fdec01ae497ff2e8c836705538ee858290e3eeea00d8c0c6c64"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/aeda6048-63dc-44ea-b479-b139131c3846___GCREC_Bact.Sp 5604.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "a3d4afa76dc82fad11c67556040ed8dcb12b005a001412c630be44ff7225a467"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/6d746b6c-52f8-4831-b541-c74d0984c130___GCREC_Bact.Sp 3169.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "b7c3a8dc268a2027852fcf05f586e057436ef64e473362f1c758420c1162446c"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/02fd4e60-db82-441c-87f6-08de768a4462___GCREC_Bact.Sp 5547.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "fc454542c58ac96b950265544f0d227f55d5f04552016e0db7d577f46f5dd867"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/b658ae6e-bdd0-4e49-8709-aa6afcb95c22___GCREC_Bact.Sp 5864.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "f8d04d91e063413332c8c2051ed27a0b8a9722b82e855b8985467cd51b14cbb7"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/d78cf219-53eb-4269-830d-e1822caa8fdd___GCREC_Bact.Sp 5755.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "16e5c4d814d7514b102f065eab7c08827057d6b2f16e2fb3ce9a45f972c4d700"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/cf155207-09bc-454e-a31b-0d469c9bb3d7___GCREC_Bact.Sp 2989.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "2b90e38f590a6ead55f60945b8b71337faca62588b1b63e4f1770866a07253d7"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/767eb77f-de18-4314-a465-4df8d442f468___GCREC_Bact.Sp 5951.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "6bf24950e0b0dd51077d4d74d69c2bfdc17187ac1aff03dae3c07d238dc7fbd6"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/08f6ed0a-4cd0-4bd3-8983-469002cad2d9___GHLB2 Leaf 9078.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "7ae2b668c901ca28f6d0ec2783785fd562921608f80a0b9d031d9d17f9965d63"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/1e65a5c4-ba60-4edb-817c-c281d5a5e364___GHLB2 Leaf 9079.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "validation",
+        "sha256": "e6f7b2aab4ef66601543065a327654bfbcfe9a2e357f12ff81110d1e7b50dafd"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/17fcb016-4663-4f95-bc0b-b40392235015___GHLB_PS Leaf 35.1 Day 13.jpg",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "51d73b34f37692189f74c2b57d931f2d76ca9f5c868beb3514c8674744f7e1ab"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/7b343a4c-5fbc-40f6-83da-ccae49ebd5fb___GHLB_PS Leaf 35 Day 13.jpg",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "cb703c50d539088eeb98e088cf938d74418c7d5e5f3dec926f6f868f8a26a74c"
+      },
+      "hamming_distance": 2
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/57e8eac3-bf54-463c-a3d7-6ef04ae0a8dc___GHLB2 Leaf 124.3.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "cf82a9f9c27e8b07b9908255aeee27697abce49ee6cdb53fa7bba3736c6d2a46"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/87815762-3104-4c15-96c5-238ecda66998___GHLB2 Leaf 124.2.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "de15801880356341ad2a0a98b88a0a577c284b22d57203aa3e0d5fec8dc82869"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/804affe6-213e-4bcc-8736-e5034a31e454___GHLB2 Leaf 8659.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "5dc620b2fed798e0c1a339e3c0301219935fca99df5d4085c9e3674b55dd4427"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/938a5ed3-127f-4e05-8e96-9d2225d094c7___GHLB2 Leaf 8784.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "644f7e64d0f190219f5c8e8d3435f0b53dd3faa0e3e0474e00fe326897c33ecb"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/8130621c-8ff8-4fd9-bd54-765491adc31f___GHLB2 Leaf 8822.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "d3fb5be9c2dc2c63e5fe2e2bce3b2cf1ab2564266c3988d87f04380c81874f13"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/b4aa6858-29d7-4ff7-9225-e5f003ce8566___GHLB2 Leaf 8856.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "7cd960af1a61b6177b68323d68b53647c840208c7a63dc194a7b4853e4530254"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/8130621c-8ff8-4fd9-bd54-765491adc31f___GHLB2 Leaf 8822.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "d3fb5be9c2dc2c63e5fe2e2bce3b2cf1ab2564266c3988d87f04380c81874f13"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/9c8ae903-054b-4c55-bce9-5a1752771123___GHLB2 Leaf 8855.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "7f76984d23db80ed7dae4e185555cb4aa1a288bd20ab87ebbba598a293a737a7"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/a5af0d83-aba8-4353-bfa4-ea4f959d9787___GHLB2 Leaf 9052.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "ee6400592adb9ecb2cd4dee15ff3a46c129564b4b3f50e85e5894bab9d38ef5d"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/9b0836db-9e56-4dc2-ba79-2d02907eaee1___GHLB2 Leaf 9048.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "6d96208ee7a2cb32888a9d8b0f5ab7c2d30366d358f3707f9d95d1a650270aa5"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/a86b02a2-3f97-4ce9-a9ff-1a77c36f9e4d___GHLB2 Leaf 8903.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "b5e35619652165b2e043a72c3f280a3432fc4af986b2a2f3867ec9b49cb4244f"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/b694de0e-542c-4b7a-b322-30cea130719d___GHLB2 Leaf 8720.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "023e834cdce5149cd1c3622f83512d17764702bb5c165dbfd358ca9933628926"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/abc618dc-e185-4866-a09c-6073404cac76___GHLB2 Leaf 153.1.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "c187aa31addeca08c0f292255fe9edadf18996da381ee88afef1353bc1af4057"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/de272472-c653-4102-beac-6813da817d21___GHLB2 Leaf 153.2.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "25583b23d782454dc1ee44810a1dceb70eb921bc5f23b5ab44b82ca2bd798980"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/cebd5337-bb61-4454-93da-bba4169f0802___GHLB2 Leaf 145.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "d6ee9c70288ff3621460b22c6a3fc0adbb0de24daf899720cb999ac49ecf3cb2"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/16e4a1f9-21c2-4c1a-bdbc-1336da74ba2c___GHLB2 Leaf 145.3.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "ebeb7555d732b3fc9e4a7bf4c27bca50ef5a62f7f3ce5fc80b90cf4a8c416733"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/d31734a0-98c8-43a2-9b17-166785e192f8___GHLB2 Leaf 8706.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "76b7dbfe837a736b675a0026c7ee5f93ad22999936def0c39bedd83e83544ba3"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/1ac4f6ea-d2d0-4b94-93f0-788a5e92fe90___GHLB2 Leaf 8707.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "6d47499841ff90a6ed93a03ad5f76e94b7739c4981d6a856706b015330d59895"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "da93f61c6f7e9864fd2d38827d838567081222ec4ebb36eeb17ec160b6f9767b"
+      },
+      "right": {
+        "path": "Tomato___healthy/883b7c13-7aef-4ae9-bd70-065a16226e9d___GH_HL Leaf 170.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "25e3044fc977a7b325e4c0107d157ea243d398ca2ef9c87d7826b26149c81433"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/167247af-fd67-4b70-a72e-052dc5ea863b___GH_HL Leaf 388.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "8eefedb8a4fb78674325f7d7275547c829400c14e5310eb6739a53bf90e6b93f"
+      },
+      "right": {
+        "path": "Tomato___healthy/9bda0790-8cb2-4dce-8b8a-debdbd08a67d___GH_HL Leaf 388.JPG",
+        "class": "Tomato___healthy",
+        "split": "test",
+        "sha256": "b01f49c9b067439751aa661556e9894d6937444d0f088e936d97b1746430d965"
+      },
+      "hamming_distance": 3
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/247e79d6-1874-4ce4-a777-a03a4f94edbf___GH_HL Leaf 211.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "4174252547064aef2c44294ef0b27f8a3f35d950f6e3d3f5041e642ce7efb8f9"
+      },
+      "right": {
+        "path": "Tomato___healthy/e545c1a3-4e0a-4951-be42-4d41a14441d7___GH_HL Leaf 211.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "38ffa9c86053be2f3744d62fb6241e065851fd86251f67e9fc222570a1c5da20"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/2a089ff8-0fcf-4b18-b746-f997e3b18065___GH_HL Leaf 456.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "471047a888fd3f98a04dea7779db512bb608d87b96f0427611fa43ab2ab222eb"
+      },
+      "right": {
+        "path": "Tomato___healthy/38f54137-3e02-48fb-9fc1-0d444a13c40b___GH_HL Leaf 456.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "1c000d0bee708721e09d2483bd03e58e4109c896d641419250aac8df375caa69"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/48a36957-9e8e-4a17-b789-e775ea4bc523___GH_HL Leaf 254.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "ec4272f875e71a6dbc15773ac7f19364eb2997ce9e904251583877607ab9ea2a"
+      },
+      "right": {
+        "path": "Tomato___healthy/e2085395-2d3c-4698-ad7f-da9fdc73c4d1___GH_HL Leaf 254.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "3a5a6953f2411d0a2687cb45726d4d72502adceed421e0ce6b8ee85193e7f5d5"
+      },
+      "hamming_distance": 3
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/5153c319-4ab2-4ad0-af02-37219b0766d3___GH_HL Leaf 500.3.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "0fa0465419a2c6e1ab49240e9b41e1c923031adbf3f82feee67b9a39c71501f4"
+      },
+      "right": {
+        "path": "Tomato___healthy/e6fdaad9-b536-46c3-a819-faf414cfbf47___GH_HL Leaf 500.2.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "40e479fc1f8768728004f09b6756ad920f6fae0024091c612c4b47f1ceaf19fc"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/8d4a3b2d-bcef-4861-a0a0-c3cb0a1990ce___GH_HL Leaf 204.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "18f79c41dff5db13151e058482f2f2841b9538a16cd911b27163418f56859bc3"
+      },
+      "right": {
+        "path": "Tomato___healthy/973c9431-f521-462d-82fa-442196087ca8___GH_HL Leaf 204.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "5f2fc50e0bd20a755e9a042299b59cbecc22ed2bc40a1aff643d969b8035229e"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/9f1704fc-28ae-4e27-a6f3-885811ea80e2___GH_HL Leaf 260.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "260305763e2da3aba702026c15b82f7677abf5345af8ee61ffcd7cf88dc07703"
+      },
+      "right": {
+        "path": "Tomato___healthy/a37b6334-5748-413a-9c7d-85c3ac8edee8___GH_HL Leaf 260.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "c878b600ddcd9ead17febb01f8a438aee17066e06330d19c4073c2c59a0549f5"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/fde29807-8223-4fc5-a06b-7cc93101a6d1___GH_HL Leaf 174.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "87d65054ec9d02113e4f6837c419106375d68713572a0e08f8b5c6e9df9139a9"
+      },
+      "right": {
+        "path": "Tomato___healthy/92c06519-cec4-4091-9ae1-5ea8b56c89cd___GH_HL Leaf 525.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "46e17af688466429e54e261f6d3d771d747acec056b92f334a9d820c412628f0"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/4d02e3e4-c583-402a-adc0-b258c8a3384f___UF.GRC_BS_Lab Leaf 0287.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "2f906b0dcc7f42163d32fb3db23bfeaea6ca8668d80c4b25fa4209843277a763"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/f8efccbd-9721-4291-a095-9fb29527bbc4___UF.GRC_BS_Lab Leaf 0235.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "test",
+        "sha256": "29dbc4dea2e4bc42ab8f7887c8ec6e6e05fecb6abf40c8c07da0aab9dacd681d"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/98ebc6ae-4ce1-4332-a55c-f6756edb6459___GCREC_Bact.Sp 3232.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "224fbcf135f04041782c768661c88fdaa0c84d28d79201489c7d863bc74e483a"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/707dc081-60c2-4362-a91e-6c6eacf4d081___GCREC_Bact.Sp 5613.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "test",
+        "sha256": "6daea1d55a0e8b12ada7b8a1cb5fa004154e0f992a1733631c58b58fbcc15f78"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/bf0b58c2-1d95-4f37-80ea-1bcd82e9c59b___GHLB2 Leaf 145.4.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "validation",
+        "sha256": "ce55b9b50a64463dbb0098a2c208c4feccacb246379dabc8d262c086a8055ebf"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/16e4a1f9-21c2-4c1a-bdbc-1336da74ba2c___GHLB2 Leaf 145.3.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "ebeb7555d732b3fc9e4a7bf4c27bca50ef5a62f7f3ce5fc80b90cf4a8c416733"
+      },
+      "hamming_distance": 5
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/5c4d21aa-76f8-4ab7-8440-65fd3cac640b___GH_HL Leaf 263.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "a0b87d552a048a2e48bbd527498d40d7dd3ef0f8547fde17d86ca1afa6bfd48b"
+      },
+      "right": {
+        "path": "Tomato___healthy/7620a603-c3cd-4893-9481-901c9950bb00___GH_HL Leaf 263.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "1d3af1d550f16a0a6dbb3472049ad5d2c9695180a1d269c268cc012c193f5708"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/2224e59e-d71f-4d3e-8d48-7dc90551aeb1___UF.GRC_BS_Lab Leaf 0251.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "test",
+        "sha256": "9623ed81ee9078dbd416bc52a7560674728cf420b220022ab1423afd7b995d5a"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/acbad9e6-d801-48d5-92ee-9fae23fcfb93___UF.GRC_BS_Lab Leaf 0250.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "test",
+        "sha256": "951e720051f66ba69c1d8b63a83f8ecdc00ba59d8096eb16cd52621f9d4bf777"
+      },
+      "hamming_distance": 5
+    }
+  ],
+  "five_example_cross_split_near_duplicate_pairs": [
+    {
+      "left": {
+        "path": "Tomato___healthy/167247af-fd67-4b70-a72e-052dc5ea863b___GH_HL Leaf 388.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "8eefedb8a4fb78674325f7d7275547c829400c14e5310eb6739a53bf90e6b93f"
+      },
+      "right": {
+        "path": "Tomato___healthy/9bda0790-8cb2-4dce-8b8a-debdbd08a67d___GH_HL Leaf 388.JPG",
+        "class": "Tomato___healthy",
+        "split": "test",
+        "sha256": "b01f49c9b067439751aa661556e9894d6937444d0f088e936d97b1746430d965"
+      },
+      "hamming_distance": 3
+    },
+    {
+      "left": {
+        "path": "Tomato___Late_blight/a5af0d83-aba8-4353-bfa4-ea4f959d9787___GHLB2 Leaf 9052.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "train",
+        "sha256": "ee6400592adb9ecb2cd4dee15ff3a46c129564b4b3f50e85e5894bab9d38ef5d"
+      },
+      "right": {
+        "path": "Tomato___Late_blight/9b0836db-9e56-4dc2-ba79-2d02907eaee1___GHLB2 Leaf 9048.JPG",
+        "class": "Tomato___Late_blight",
+        "split": "test",
+        "sha256": "6d96208ee7a2cb32888a9d8b0f5ab7c2d30366d358f3707f9d95d1a650270aa5"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/2a089ff8-0fcf-4b18-b746-f997e3b18065___GH_HL Leaf 456.1.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "471047a888fd3f98a04dea7779db512bb608d87b96f0427611fa43ab2ab222eb"
+      },
+      "right": {
+        "path": "Tomato___healthy/38f54137-3e02-48fb-9fc1-0d444a13c40b___GH_HL Leaf 456.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "1c000d0bee708721e09d2483bd03e58e4109c896d641419250aac8df375caa69"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___healthy/5153c319-4ab2-4ad0-af02-37219b0766d3___GH_HL Leaf 500.3.JPG",
+        "class": "Tomato___healthy",
+        "split": "train",
+        "sha256": "0fa0465419a2c6e1ab49240e9b41e1c923031adbf3f82feee67b9a39c71501f4"
+      },
+      "right": {
+        "path": "Tomato___healthy/e6fdaad9-b536-46c3-a819-faf414cfbf47___GH_HL Leaf 500.2.JPG",
+        "class": "Tomato___healthy",
+        "split": "validation",
+        "sha256": "40e479fc1f8768728004f09b6756ad920f6fae0024091c612c4b47f1ceaf19fc"
+      },
+      "hamming_distance": 4
+    },
+    {
+      "left": {
+        "path": "Tomato___Bacterial_spot/01a3cf3f-94c1-44d5-8972-8c509d62558e___GCREC_Bact.Sp 3396.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "train",
+        "sha256": "36f537cc7496d7bfb5221832df23d58a5adf9892c44b127afee82ccb0a357269"
+      },
+      "right": {
+        "path": "Tomato___Bacterial_spot/cc10d1bc-301a-4f99-85cb-94c73acfbeea___GCREC_Bact.Sp 3397.JPG",
+        "class": "Tomato___Bacterial_spot",
+        "split": "validation",
+        "sha256": "b6a8d6cb6bb2aaed90402f136dbe2753beef8177d7473ca82bcc7ef1bded2c24"
+      },
+      "hamming_distance": 5
+    }
+  ]
+}

@@ -13,7 +13,9 @@ from __future__ import annotations
 
 import random
 import json
+import hashlib
 import os
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
@@ -190,6 +192,24 @@ def load_or_create_split_manifest(
             present_classes = {Path(relative).parts[0] for relative in file_list}
             if present_classes != set(classes):
                 raise ValueError(f"Every class must appear in the {split_name} split.")
+        fractions = manifest.get("fractions")
+        expected_fractions = {"train": 0.70, "validation": 0.15, "test": 0.15}
+        if fractions != expected_fractions:
+            raise ValueError(f"Split manifest fractions must be {expected_fractions}.")
+        counts_by_split_class = {
+            split_name: Counter(Path(relative).parts[0] for relative in file_list)
+            for split_name, file_list in splits.items()
+        }
+        for class_name, class_files in files_by_class.items():
+            expected_counts = _stratified_split_counts(len(class_files))
+            actual_counts = {
+                split_name: counts_by_split_class[split_name].get(class_name, 0)
+                for split_name in expected_splits
+            }
+            if actual_counts != expected_counts:
+                raise ValueError(
+                    f"Split counts for {class_name!r} do not match the recorded stratified fractions."
+                )
         return manifest
 
     rng = random.Random(seed)
@@ -199,11 +219,9 @@ def load_or_create_split_manifest(
             raise ValueError(f"Class {class_name!r} needs at least 3 images for train/validation/test splits.")
         shuffled = list(files)
         rng.shuffle(shuffled)
-        n_train = max(1, round(len(shuffled) * 0.70))
-        n_validation = max(1, round(len(shuffled) * 0.15))
-        if n_train + n_validation >= len(shuffled):
-            n_train = len(shuffled) - 2
-            n_validation = 1
+        counts = _stratified_split_counts(len(shuffled))
+        n_train = counts["train"]
+        n_validation = counts["validation"]
         split_files["train"].extend(shuffled[:n_train])
         split_files["validation"].extend(shuffled[n_train:n_train + n_validation])
         split_files["test"].extend(shuffled[n_train + n_validation:])
@@ -224,6 +242,122 @@ def load_or_create_split_manifest(
         file.write("\n")
     os.replace(temporary, manifest_path)
     return manifest
+
+
+def _stratified_split_counts(sample_count: int) -> dict[str, int]:
+    """Return per-class counts using the frozen 70/15/15 rounding policy."""
+    if sample_count < 3:
+        raise ValueError("Each class needs at least 3 images for train/validation/test splits.")
+    n_train = max(1, round(sample_count * 0.70))
+    n_validation = max(1, round(sample_count * 0.15))
+    if n_train + n_validation >= sample_count:
+        n_train = sample_count - 2
+        n_validation = 1
+    return {
+        "train": n_train,
+        "validation": n_validation,
+        "test": sample_count - n_train - n_validation,
+    }
+
+
+def _load_split_file_paths(split_manifest_path: str | Path) -> list[str]:
+    try:
+        with Path(split_manifest_path).open("r", encoding="utf-8") as file:
+            manifest = json.load(file)
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"Could not read split manifest {split_manifest_path}: {exc}") from exc
+    splits = manifest.get("splits") if isinstance(manifest, dict) else None
+    if not isinstance(splits, dict) or set(splits) != {"train", "validation", "test"}:
+        raise ValueError("Split manifest must contain train, validation, and test file lists.")
+    if any(
+        not isinstance(paths, list) or any(not isinstance(path, str) for path in paths)
+        for paths in splits.values()
+    ):
+        raise ValueError("Split manifest contains invalid file lists.")
+    paths = [path for split_paths in splits.values() for path in split_paths]
+    if len(paths) != len(set(paths)):
+        raise ValueError("Split manifest assigns a file to more than one split.")
+    return sorted(paths)
+
+
+def create_split_hashes(
+    dataset_root: str | Path,
+    split_manifest_path: str | Path,
+    hashes_path: str | Path,
+) -> dict:
+    """Create a SHA-256 manifest for every file listed in the frozen split."""
+    root = Path(dataset_root).resolve()
+    hashes: dict[str, str] = {}
+    for relative_path in _load_split_file_paths(split_manifest_path):
+        path = (root / relative_path).resolve()
+        if root not in path.parents:
+            raise ValueError(f"Split path escapes the dataset directory: {relative_path}")
+        if not path.is_file():
+            raise FileNotFoundError(f"Split file is missing: {relative_path}")
+        digest = hashlib.sha256()
+        with path.open("rb") as image_file:
+            for chunk in iter(lambda: image_file.read(1024 * 1024), b""):
+                digest.update(chunk)
+        hashes[relative_path] = digest.hexdigest()
+
+    result = {"algorithm": "sha256", "files": hashes}
+    destination = Path(hashes_path)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = destination.with_name(destination.name + ".tmp")
+    with temporary.open("w", encoding="utf-8") as file:
+        json.dump(result, file, indent=2)
+        file.write("\n")
+    os.replace(temporary, destination)
+    return result
+
+
+def verify_split_hashes(
+    dataset_root: str | Path,
+    split_manifest_path: str | Path,
+    hashes_path: str | Path,
+) -> dict[str, list[str] | bool]:
+    """Recompute split-file hashes and report missing or changed paths.
+
+    Intended for evaluation/data-integrity checks. The training pipeline does
+    not call this function, so test files are never hashed during training.
+    """
+    try:
+        with Path(hashes_path).open("r", encoding="utf-8") as file:
+            recorded = json.load(file)
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"Could not read split hash manifest {hashes_path}: {exc}") from exc
+    if (
+        not isinstance(recorded, dict)
+        or recorded.get("algorithm") != "sha256"
+        or not isinstance(recorded.get("files"), dict)
+        or any(not isinstance(path, str) or not isinstance(digest, str) for path, digest in recorded["files"].items())
+    ):
+        raise ValueError("Split hash manifest must contain SHA-256 hashes keyed by relative file path.")
+
+    manifest_paths = set(_load_split_file_paths(split_manifest_path))
+    recorded_paths = set(recorded["files"])
+    missing = sorted(recorded_paths - manifest_paths)
+    changed: list[str] = []
+    root = Path(dataset_root).resolve()
+    for relative_path in sorted(manifest_paths):
+        path = (root / relative_path).resolve()
+        if root not in path.parents:
+            raise ValueError(f"Split path escapes the dataset directory: {relative_path}")
+        if not path.is_file():
+            missing.append(relative_path)
+            continue
+        if relative_path not in recorded["files"]:
+            changed.append(relative_path)
+            continue
+        digest = hashlib.sha256()
+        with path.open("rb") as image_file:
+            for chunk in iter(lambda: image_file.read(1024 * 1024), b""):
+                digest.update(chunk)
+        if digest.hexdigest() != recorded["files"][relative_path]:
+            changed.append(relative_path)
+    missing = sorted(set(missing))
+    changed = sorted(set(changed))
+    return {"ok": not missing and not changed, "missing": missing, "changed": changed}
 
 
 def build_datasets(
